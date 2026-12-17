@@ -1,0 +1,43 @@
+
+{
+  "categories": [
+    {
+      "id": "math",
+      "name": "Matematika",
+      "icon": "🔢"
+    },
+    {
+      "id": "history",
+      "name": "Tarix",
+      "icon": "🏛️"
+    },
+    {
+      "id": "science",
+      "name": "Fan",
+      "icon": "🔬"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "category": "math",
+      "question": "5 × 6 nechiga teng?",
+      "options": ["25", "30", "35", "40"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "category": "math",
+      "question": "12 + 8 nechiga teng?",
+      "options": ["18", "20", "22", "24"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "category": "history",
+      "question": "Amir Temur qaysi yilda tug‘ilgan?",
+      "options": ["1336", "1405", "1220", "1450"],
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+
+{
+  "categories": [
+    {"id": "math", "name": "Matematika", "icon": "🔢"},
+    {"id": "history", "name": "Tarix", "icon": "🏛️"},
+    {"id": "science", "name": "Fan", "icon": "🔬"},
+    {"id": "geography", "name": "Geografiya", "icon": "🌍"},
+    {"id": "english", "name": "Ingliz tili", "icon": "🇬🇧"},
+    {"id": "general", "name": "Umumiy bilimlar", "icon": "🧠"}
+  ],
+  "questions": [
+    {"id": 1, "category": "math", "question": "5 × 6 nechiga teng?", "options": ["25", "30", "35", "40"], "correctAnswer": 1},
+    {"id": 2, "category": "math", "question": "12 + 8 nechiga teng?", "options": ["18", "20", "22", "24"], "correctAnswer": 1},
+
+    {"id": 3, "category": "history", "question": "Amir Temur qaysi yilda tug‘ilgan?", "options": ["1336", "1405", "1220", "1450"], "correctAnswer": 0},
+    {"id": 4, "category": "history", "question": "O‘zbekiston mustaqillikni qachon e'lon qilgan?", "options": ["1990", "1991", "1992", "1993"], "correctAnswer": 1},
+
+    {"id": 5, "category": "science", "question": "Suvning kimyoviy formulasi nima?", "options": ["CO2", "O2", "H2O", "NaCl"], "correctAnswer": 2},
+    {"id": 6, "category": "science", "question": "Quyosh qaysi turdagi osmon jismi?", "options": ["Sayyora", "Yulduz", "Yo‘ldosh", "Asteroid"], "correctAnswer": 1},
+
+    {"id": 7, "category": "geography", "question": "O‘zbekiston poytaxti qaysi shahar?", "options": ["Samarqand", "Toshkent", "Buxoro", "Xiva"], "correctAnswer": 1},
+    {"id": 8, "category": "geography", "question": "Dunyodagi eng katta okean qaysi?", "options": ["Atlantika", "Hind", "Tinch", "Shimoliy Muz"], "correctAnswer": 2},
+
+    {"id": 9, "category": "english", "question": "Apple so‘zining tarjimasi nima?", "options": ["Olma", "Nok", "Uzum", "Anor"], "correctAnswer": 0},
+    {"id": 10, "category": "english", "question": "Book so‘zining tarjimasi nima?", "options": ["Daftar", "Kitob", "Qalam", "Stol"], "correctAnswer": 1},
+
+    {"id": 11, "category": "general", "question": "Bir haftada necha kun bor?", "options": ["5", "6", "7", "8"], "correctAnswer": 2},
+    {"id": 12, "category": "general", "question": "Bir yilda necha oy bor?", "options": ["10", "11", "12", "13"], "correctAnswer": 2}
+  ]
+}
